@@ -1,9 +1,14 @@
 # SDS WhatsApp Software
 
-- Rebranding ID: 681617a3b61e49fca4745e34
-- User ID: 636e20312f120822321babdd
-- App name: SDS WhatsApp Software
-- Product name: Button Sender
+SDS WhatsApp Software by Shraddha Digital Solution.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/shraddha-digital-solution/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/shraddha-digital-solution/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/shraddha-digital-solution/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **SDS WhatsApp Software** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/shraddha-digital-solution/releases/latest) and reinstall.
